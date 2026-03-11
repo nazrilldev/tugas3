@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Nazril Ilham — Portofolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="kursor"      id="kursor"></div>
+  <div class="kursor-jejak" id="kursor-jejak"></div>
+
+  <!-- Garis dekorasi vertikal kiri -->
+  <div class="garis-kiri"></div>
+
+
+  <!-- ── NAVBAR ── -->
+  <nav>
+    <a href="#beranda" class="nav-logo"><span>.</span></a>
+
+    <ul class="nav-tautan">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#portofolio">Portofolio</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <div class="nav-kanan">
+      <a href="#kontak" class="tombol-sewa">Hire Me</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-overlay" id="navOverlay">
+    <a href="#beranda"    onclick="tutupNav()">Beranda</a>
+    <a href="#tentang"    onclick="tutupNav()">Tentang</a>
+    <a href="#keahlian"   onclick="tutupNav()">Keahlian</a>
+    <a href="#portofolio" onclick="tutupNav()">Portofolio</a>
+    <a href="#kontak"     onclick="tutupNav()">Kontak</a>
+    <a href="#kontak" class="tombol-sewa" onclick="tutupNav()">Hire Me</a>
+  </div>
+
+
+  <!-- ── HERO ── -->
+  <section id="beranda">
+    <div class="hero-wrap container">
+
+      <div class="hero-bg-num">01</div>
+
+      <!-- Teks kiri -->
+      <div class="hero-teks">
+        <p class="hero-sub">Portofolio &mdash; 2025</p>
+
+        <h1 class="hero-nama">Muhammad<br><span class="aksen">Nazril</span></h1>
+        <div class="hero-nama-bawah">Ilham</div>
+
+        <div class="hero-row">
+          <p class="hero-peran">Web Developer &amp; Sistem Informasi</p>
+          <p class="hero-bio">
+            Membangun antarmuka yang bersih, sistem yang efisien,
+            dan pengalaman digital yang tak terlupakan. Berbasis di Sumatera Utara.
+          </p>
+        </div>
+
+        <div class="hero-btns">
+          <a href="#portofolio" class="btn-primer">&#8594; Lihat portofolio</a>
+          <a href="#kontak"     class="btn-garis">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <!-- Foto kanan -->
+      <div class="hero-kanan">
+        <div class="hero-foto-frame">
+          <img src="assets/foto.jpg" alt="Muhammad Nazril Ilham">
+          <div class="hero-stat-strip">
+            <div class="hstat">
+
+    </div>
+  </section>
+
+
+  <!-- ── TENTANG ── -->
+  <section id="tentang">
+    <div class="tentang-wrap container">
+
+      <!-- Kiri: foto -->
+      <div class="tentang-kiri tampil">
+        <div class="tentang-foto">
+          <img src="assets/foto1.jpg" alt="Muhammad Nazril Ilham">
+          <div class="tentang-foto-tag">📍 Sumatera Utara</div>
+        </div>
+      </div>
+
+      <!-- Kanan: teks -->
+      <div class="tentang-kanan tampil">
+        <div class="tag">Tentang Saya</div>
+        <h2 class="tentang-h">Pembangun<br><span>Solusi Digital</span></h2>
+
+        <p class="tentang-p">
+          Saya adalah mahasiswa Sistem Informasi yang berfokus pada pengembangan aplikasi web, 
+          desain antarmuka pengguna, dan rekayasa perangkat lunak. Saya menikmati setiap tahap 
+          pembangunan produk — dari wireframe hingga deployment.
+        </p>
+        <p class="tentang-p">
+          Dengan pengalaman di berbagai proyek nyata, saya terbiasa bekerja lintas disiplin: 
+          mengkombinasikan logika pemrograman dengan kepekaan desain untuk menghasilkan 
+          produk yang fungsional sekaligus estetis.
+        </p>
+
+    </div>
+  </section>
+
+
+  <!-- ── KEAHLIAN ── -->
+  <section id="keahlian">
+    <div class="container">
+
+      <div class="keahlian-header tampil">
+        <div class="keahlian-header-kiri">
+          <div class="tag">Bahasa Pemrograman</div>
+          <h2 class="keahlian-h">Stack &amp;<br><span>Teknologi</span></h2>
+        </div>
+        <p class="keahlian-sub"></p>
+      </div>
+
+      <div class="skill-list tampil">
+
+        <div class="skill-item">
+          <span class="skill-num">01</span>
+          <div class="skill-isi">
+            <span class="skill-ikon">🐍</span>
+            <div class="skill-nama">Python</div>
+            <div class="skill-desk">Analisis data, otomasi, machine learning, dan pengembangan API backend yang cepat.</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-num">02</span>
+          <div class="skill-isi">
+            <span class="skill-ikon">⚙️</span>
+            <div class="skill-nama">C / C++</div>
+            <div class="skill-desk">Pemrograman sistem tingkat rendah, algoritma kompetitif, dan embedded software.</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-num">03</span>
+          <div class="skill-isi">
+            <span class="skill-ikon">🌐</span>
+            <div class="skill-nama">HTML &amp; CSS</div>
+            <div class="skill-desk">Markup semantik, layout responsif, animasi CSS, dan fondasi tampilan web modern.</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-num">04</span>
+          <div class="skill-isi">
+            <span class="skill-ikon">⚡</span>
+            <div class="skill-nama">JavaScript</div>
+            <div class="skill-desk">Antarmuka web dinamis, logika sisi klien, dan aplikasi berbasis data real-time.</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-num">05</span>
+          <div class="skill-isi">
+            <span class="skill-ikon">🐘</span>
+            <div class="skill-nama">PHP</div>
+            <div class="skill-desk">Pengembangan web server-side, manajemen sesi, dan integrasi basis data.</div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <span class="skill-num">06</span>
+          <div class="skill-isi">
+            <span class="skill-ikon">🗄️</span>
+            <div class="skill-nama">SQL</div>
+            <div class="skill-desk">Desain skema, query kompleks, dan optimasi basis data relasional untuk sistem informasi.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── PORTOFOLIO ── -->
+  <section id="portofolio">
+    <div class="container">
+
+      <div class="porto-header tampil">
+        <div>
+          <div class="tag">Karya Saya</div>
+          <h2 class="porto-h">Proyek <span>Pilihan</span></h2>
+        </div>
+        <div class="porto-count">06</div>
+      </div>
+
+      <div class="porto-grid tampil">
+
+        <div class="porto-item">
+          <div class="porto-thumb">
+            🛍️
+            <div class="porto-cat">Web · E-Commerce</div>
+          </div>
+          <div class="porto-isi">
+            <div class="porto-judul">TokoKita — Platform Belanja Online</div>
+            <div class="porto-desk">E-commerce lengkap: manajemen produk, keranjang belanja, pembayaran, dan dasbor penjual mandiri.</div>
+            <div class="badge-wrap">
+              <span class="badge r">PHP</span>
+              <span class="badge w">MySQL</span>
+              <span class="badge r">JavaScript</span>
+              <span class="badge w">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="porto-item">
+          <div class="porto-thumb">
+            📚
+            <div class="porto-cat">Sistem Informasi</div>
+          </div>
+          <div class="porto-isi">
+            <div class="porto-judul">SiAkad — Akademik Sekolah</div>
+            <div class="porto-desk">Sistem informasi akademik — nilai, absensi, jadwal — dengan portal guru, siswa, dan orang tua.</div>
+            <div class="badge-wrap">
+              <span class="badge r">PHP</span>
+              <span class="badge w">MySQL</span>
+              <span class="badge r">jQuery</span>
+              <span class="badge w">HTML & CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="porto-item">
+          <div class="porto-thumb">
+            🍔
+            <div class="porto-cat">Mobile · Kuliner</div>
+          </div>
+          <div class="porto-isi">
+            <div class="porto-judul">MakanYuk — Pesan Makanan</div>
+            <div class="porto-desk">Aplikasi mobile untuk memesan makanan lokal, tracking real-time, ulasan, dan dompet digital.</div>
+            <div class="badge-wrap">
+              <span class="badge r">Flutter</span>
+              <span class="badge w">Python</span>
+              <span class="badge r">Firebase</span>
+              <span class="badge w">REST API</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── KONTAK ── -->
+  <section id="kontak">
+    <div class="container">
+
+      <div class="kontak-top tampil">
+        <div class="tag" style="justify-content:center;">Mulai Percakapan</div>
+        <div class="kontak-besar">Mari<br><span>Bekerja</span><br>Sama.</div>
+        <p class="kontak-sub">Punya proyek atau ide yang ingin diwujudkan? Saya siap mendengar dan berkolaborasi.</p>
+        <a href="mailto:nazrililham1390@gmail.com" class="btn-primer">&#8594; Kirim Email Sekarang</a>
+      </div>
+
+      <div class="kontak-grid tampil">
+
+        <!-- Info kiri -->
+        <div class="kontak-info">
+          <a href="mailto:nazrililham1390@gmail.com" class="kontak-info-item">
+            <span class="ki-ikon">📧</span>
+            <div>
+              <span class="ki-label">Email</span>
+              <span class="ki-val">nazrililham1390@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/6281365732534" class="kontak-info-item" target="_blank">
+            <span class="ki-ikon">💬</span>
+            <div>
+              <span class="ki-label">WhatsApp</span>
+              <span class="ki-val">+6281365732534</span>
+            </div>
+          </a>
+          </a>
+          <a href="https://github.com/nazrilldev" class="kontak-info-item" target="_blank">
+            <span class="ki-ikon">🐙</span>
+            <div>
+              <span class="ki-label">GitHub</span>
+              <span class="ki-val">github.com/nazril</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Form kanan -->
+        <div class="form-wrap">
+          <div class="form-baris">
+            <div class="form-grup">
+              <label>Nama</label>
+              <input type="text" placeholder="Nama Anda">
+            </div>
+            <div class="form-grup">
+              <label>Email</label>
+              <input type="email" placeholder="email@contoh.com">
+            </div>
+          </div>
+          <div class="form-grup">
+            <label>Subjek</label>
+            <input type="text" placeholder="Topik pesan Anda">
+          </div>
+          <div class="form-grup">
+            <label>Pesan</label>
+            <textarea placeholder="Ceritakan proyek atau ide Anda..."></textarea>
+          </div>
+          <button class="btn-primer btn-kirim" id="tombolKirim">
+            &#8594; Kirim Pesan
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-copy">© 2025 <span>Muhammad Nazril Ilham</span>. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="#">Kebijakan Privasi</a>
+      <a href="#">Syarat Penggunaan</a>
+    </div>
+  </footer>
+
+
+  <!-- ── JAVASCRIPT ── -->
+  <script>
+    // Custom cursor
+    const kursor = document.getElementById('kursor');
+    const jejak  = document.getElementById('kursor-jejak');
+    document.addEventListener('mousemove', e => {
+      kursor.style.left = e.clientX + 'px';
+      kursor.style.top  = e.clientY + 'px';
+      jejak.style.left  = e.clientX + 'px';
+      jejak.style.top   = e.clientY + 'px';
+    });
+
+    // Hamburger
+    const hamburger  = document.getElementById('hamburger');
+    const navOverlay = document.getElementById('navOverlay');
+    hamburger.addEventListener('click', () => navOverlay.classList.toggle('buka'));
+    function tutupNav() { navOverlay.classList.remove('buka'); }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) setTimeout(() => e.target.classList.add('terlihat'), i * 100);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.tampil').forEach(el => observer.observe(el));
+
+    // Active nav highlight
+    const seksi = document.querySelectorAll('section[id]');
+    const links = document.querySelectorAll('.nav-tautan a');
+    window.addEventListener('scroll', () => {
+      let aktif = '';
+      seksi.forEach(s => { if (window.scrollY >= s.offsetTop - 100) aktif = s.id; });
+      links.forEach(a => { a.style.color = a.getAttribute('href') === '#' + aktif ? 'var(--merah)' : ''; });
+    });
+
+    // Form feedback
+    document.getElementById('tombolKirim').addEventListener('click', function(e) {
+      e.preventDefault();
+      this.textContent = '✓ Pesan Terkirim!';
+      this.style.background = '#16a34a';
+      this.style.boxShadow  = '0 4px 24px rgba(22,163,74,0.3)';
+      setTimeout(() => {
+        this.textContent   = '→ Kirim Pesan';
+        this.style.background = '';
+        this.style.boxShadow  = '';
+      }, 3000);
+    });
+  </script>
+
+</body>
+</html>
